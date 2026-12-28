@@ -1,0 +1,90 @@
+# Footprints
+
+Explore the Moon alone, on foot and by rover.
+
+![An astronaut walking towards a mountain on the Moon](moon.png)
+
+**This is version 0.1.0, an early test.** The game is not finished. You can walk and drive around, and that is all so far.
+
+**[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
+
+## What is in it
+
+- A large piece of the Moon, with mountains shaped from real Moon height data
+- A whole day and night in 60 minutes, with the Sun, the Earth and the stars
+- An astronaut you see through the visor or from behind, with low gravity and footprints that stay
+- A rover to drive, with headlights and wheel tracks
+
+## What is not in it yet
+
+- The base, oxygen, food and water, the map, the story and sound
+- The final rover. This one will be replaced.
+- Saving. Every start is a new start. Only your settings are kept.
+
+## Keys
+
+| Key | What it does |
+| --- | --- |
+| Mouse | Look around |
+| W A S D | Walk, or drive |
+| Shift | Run |
+| Space | Jump, or brake |
+| E | Get in or out of the rover |
+| L | Rover headlights |
+| V | See from inside or outside |
+| N (hold) | Make time run fast. This is for testing. |
+| F11 | Full screen |
+| Esc | Settings, credits, quit |
+
+## Windows (64-bit)
+
+1. Download the `.exe` file and open it. There is nothing to install.
+2. Windows may show "Windows protected your PC", because the game has no paid signature. Press **More info**, then **Run anyway**.
+
+The game needs a graphics card or chip that supports Vulkan. If it runs slowly, press **Esc** and choose **Low**.
+
+## Mac (not tested)
+
+**Nobody has tried this version on a Mac yet, so it may not work.**
+
+1. Download the `.zip` file and open it, then drag Footprints into Applications.
+2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
+3. Open **System Settings > Privacy & Security**, scroll down and press **Open Anyway**.
+
+## Credits
+
+Made with [Godot Engine](https://godotengine.org/license). Code, 3D models and writing were made with AI (Claude, by Anthropic).
+
+**Earth**  
+NASA Earth Observatory, Blue Marble Next Generation (April 2004).  
+Clouds: NASA's Goddard Space Flight Center, Scientific Visualization Studio.  
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/  
+https://svs.gsfc.nasa.gov/3615  
+Changed: made smaller and combined.
+
+**Stars and Milky Way**  
+NASA's Goddard Space Flight Center Scientific Visualization Studio, Deep Star  
+Maps 2020, by Ernie Wright. https://svs.gsfc.nasa.gov/4851  
+The map uses star lists from ESA's Hipparcos and Tycho-2 (Credit: ESA) and  
+from Gaia Data Release 2 (ESA/Gaia/DPAC), with help from the Yale Bright Star  
+Catalog and UCAC3.  
+ESA shares the Hipparcos and Tycho catalogues under CC BY-NC 3.0 IGO:  
+https://creativecommons.org/licenses/by-nc/3.0/igo/  
+Changed: the brightest stars were picked out and the Milky Way was softened.
+
+**Shape of the mountains**  
+SLDEM2015, from the Lunar Orbiter Laser Altimeter team (NASA's Lunar  
+Reconnaissance Orbiter) and the Kaguya (SELENE) team (JAXA).  
+Barker, M. K., and others (2016), Icarus 273, 346-355.  
+https://imbrium.mit.edu/DATA/SLDEM2015/  
+Changed: cut out, softened, enlarged and given small craters.
+
+**How the astronaut walks**  
+Helwig, N. and Hsiao-Wecksler, E. (2016). Multivariate Gait Data.  
+UCI Machine Learning Repository. https://doi.org/10.24432/C5861T  
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/  
+Changed: averaged over 10 people and turned into paths for the feet.
+
+NASA, ESA and JAXA do not endorse this game and had no part in making it.
+
+The full list of credits and licences is in the game: press **Esc**, then **Credits and licences**.
