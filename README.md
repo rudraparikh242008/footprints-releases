@@ -4,7 +4,7 @@ Explore the Moon alone, on foot and by rover.
 
 ![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 1.0.0.** You can explore the Moon freely, on foot and by rover. The story and survival parts are still being made.
+**This is version 1.1.0.** You can explore the Moon freely, on foot and by rover. The story and survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -14,14 +14,19 @@ Explore the Moon alone, on foot and by rover.
 - A whole day and night in 60 minutes, with the Sun, the Earth and the stars
 - An astronaut you see through the visor or from behind, with low gravity and footprints that stay
 - A rover to drive, with headlights and wheel tracks
-- New in 1.0.0: a home screen, and a loading screen
 
 ![An astronaut walking towards a mountain on the Moon](moon.png)
+
+## What is new in 1.1.0
+
+- The rover is redesigned. It has side windows, so you can look left and right while you drive.
+- Its outside is more realistic, with bolted window frames, repair covers and a new back hatch. The covers and the hatch do not open yet.
+
+![The redesigned rover on the Moon](rover.png)
 
 ## What is not in it yet
 
 - The base, oxygen, food and water, the map, the story and sound
-- The final rover. This one will be replaced.
 - Saving. Every start is a new start. Only your settings are kept.
 
 ## Keys
@@ -49,7 +54,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Mac
 
-**Version 0.1.0 worked on a Mac. Version 1.0.0 has not been tried on one yet.** If it does not work, version 0.1.0 is still on the download page.
+**Version 0.1.0 worked on a Mac. Version 1.1.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
