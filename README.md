@@ -2,9 +2,9 @@
 
 Explore the Moon alone, on foot and by rover.
 
-![An astronaut walking towards a mountain on the Moon](moon.png)
+![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 0.1.0, an early test.** The game is not finished. You can walk and drive around, and that is all so far.
+**This is version 1.0.0.** You can explore the Moon freely, on foot and by rover. The story and survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -14,6 +14,9 @@ Explore the Moon alone, on foot and by rover.
 - A whole day and night in 60 minutes, with the Sun, the Earth and the stars
 - An astronaut you see through the visor or from behind, with low gravity and footprints that stay
 - A rover to drive, with headlights and wheel tracks
+- New in 1.0.0: a home screen, and a loading screen
+
+![An astronaut walking towards a mountain on the Moon](moon.png)
 
 ## What is not in it yet
 
@@ -25,6 +28,7 @@ Explore the Moon alone, on foot and by rover.
 
 | Key | What it does |
 | --- | --- |
+| Arrow keys and Enter, or the mouse | Choose on the home screen |
 | Mouse | Look around |
 | W A S D | Walk, or drive |
 | Shift | Run |
@@ -34,7 +38,7 @@ Explore the Moon alone, on foot and by rover.
 | V | See from inside or outside |
 | N (hold) | Make time run fast. This is for testing. |
 | F11 | Full screen |
-| Esc | Settings, credits, quit |
+| Esc | Settings, credits, home screen, quit |
 
 ## Windows (64-bit)
 
@@ -43,9 +47,9 @@ Explore the Moon alone, on foot and by rover.
 
 The game needs a graphics card or chip that supports Vulkan. If it runs slowly, press **Esc** and choose **Low**.
 
-## Mac (not tested)
+## Mac
 
-**Nobody has tried this version on a Mac yet, so it may not work.**
+**Version 0.1.0 worked on a Mac. Version 1.0.0 has not been tried on one yet.** If it does not work, version 0.1.0 is still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
@@ -53,7 +57,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Credits
 
-Made with [Godot Engine](https://godotengine.org/license). Code, 3D models and writing were made with AI (Claude, by Anthropic).
+Made with [Godot Engine](https://godotengine.org/license). Code, 3D models, the home and loading screens, and writing were made with AI (Claude, by Anthropic).
 
 **Earth**  
 NASA Earth Observatory, Blue Marble Next Generation (April 2004).  
