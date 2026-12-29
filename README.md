@@ -4,7 +4,7 @@ Explore the Moon alone, on foot and by rover.
 
 ![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 2.0.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
+**This is version 2.1.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -14,26 +14,29 @@ Explore the Moon alone, on foot and by rover.
 - A whole day and night in 60 minutes, with the Sun, the Earth and the stars
 - An astronaut you see through the visor or from behind, with low gravity and footprints that stay
 - A rover to drive, with headlights and wheel tracks
+- A Moon base with a covered garage, rooms to walk through, lifts, two landing pads, a nuclear power unit and roads
 
 ![An astronaut walking towards a mountain on the Moon](moon.png)
 
 ![The rover on the Moon](rover.png)
 
-## What is new in 2.0.0
-
-- A Moon base, with a covered garage for the rover
-- Rooms you can walk through: an airlock, a lab, a plant room, a workshop, a kitchen, bedrooms, mission control and more, with lifts between the floors
-- A landing pad 1.5 km away behind a wall of soil, a smaller second pad, and a nuclear power unit
-- Roads with small marker lights that lead to them
-
 ![The Moon base by day](base.png)
 
-![Inside the base, looking into the plant room and the lab](inside.png)
+## What is new in 2.1.0
+
+- The ground, hills, mountains and rocks have real depth, with small stones, dents and rough slopes
+- The world is solid. Walls, ceilings, furniture, lamps, road posts and big rocks stop you and the rover, and the tyres roll over small stones.
+- You take your spacesuit off inside the base and put it on again before you go out. Inside, you see through your own eyes only.
+- The living room is now a crew room with exercise machines like the ones astronauts need in low gravity
+- The hands hold the bars when you get in and out of the rover
+- The download for Windows is about a third smaller
+
+![The crew room with its exercise machines](inside.png)
 
 ## What is not in it yet
 
 - Oxygen, food and water, the map, the story and sound
-- Working things in the base: the computers, beds, kitchen and other equipment are only there to look at for now. You keep your suit on indoors.
+- Working things in the base: the computers, beds, kitchen and other equipment are only there to look at for now.
 - Saving. Every start is a new start. Only your settings are kept.
 
 ## Keys
@@ -45,7 +48,7 @@ Explore the Moon alone, on foot and by rover.
 | W A S D | Walk, or drive |
 | Shift | Run |
 | Space | Jump, or brake |
-| E | Get in or out of the rover, open the airlock doors, take a lift |
+| E | Get in or out of the rover, open the airlock doors, take a lift, put your suit on |
 | Q | Take a lift down |
 | L | Rover headlights |
 | V | See from inside or outside |
@@ -62,7 +65,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Mac
 
-**Version 0.1.0 worked on a Mac. Version 2.0.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
+**Version 0.1.0 worked on a Mac. Version 2.1.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
@@ -94,7 +97,7 @@ SLDEM2015, from the Lunar Orbiter Laser Altimeter team (NASA's Lunar
 Reconnaissance Orbiter) and the Kaguya (SELENE) team (JAXA).  
 Barker, M. K., and others (2016), Icarus 273, 346-355.  
 https://imbrium.mit.edu/DATA/SLDEM2015/  
-Changed: cut out, softened, enlarged and given small craters.
+Changed: cut out, softened, enlarged and given small craters and rougher slopes.
 
 **Letters on the signs of the base**  
 Inter, by The Inter Project Authors. https://rsms.me/inter/  
