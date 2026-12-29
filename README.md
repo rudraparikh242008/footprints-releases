@@ -4,7 +4,7 @@ Explore the Moon alone, on foot and by rover.
 
 ![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 1.1.0.** You can explore the Moon freely, on foot and by rover. The story and survival parts are still being made.
+**This is version 2.0.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -17,16 +17,23 @@ Explore the Moon alone, on foot and by rover.
 
 ![An astronaut walking towards a mountain on the Moon](moon.png)
 
-## What is new in 1.1.0
+![The rover on the Moon](rover.png)
 
-- The rover is redesigned. It has side windows, so you can look left and right while you drive.
-- Its outside is more realistic, with bolted window frames, repair covers and a new back hatch. The covers and the hatch do not open yet.
+## What is new in 2.0.0
 
-![The redesigned rover on the Moon](rover.png)
+- A Moon base, with a covered garage for the rover
+- Rooms you can walk through: an airlock, a lab, a plant room, a workshop, a kitchen, bedrooms, mission control and more, with lifts between the floors
+- A landing pad 1.5 km away behind a wall of soil, a smaller second pad, and a nuclear power unit
+- Roads with small marker lights that lead to them
+
+![The Moon base by day](base.png)
+
+![Inside the base, looking into the plant room and the lab](inside.png)
 
 ## What is not in it yet
 
-- The base, oxygen, food and water, the map, the story and sound
+- Oxygen, food and water, the map, the story and sound
+- Working things in the base: the computers, beds, kitchen and other equipment are only there to look at for now. You keep your suit on indoors.
 - Saving. Every start is a new start. Only your settings are kept.
 
 ## Keys
@@ -38,7 +45,8 @@ Explore the Moon alone, on foot and by rover.
 | W A S D | Walk, or drive |
 | Shift | Run |
 | Space | Jump, or brake |
-| E | Get in or out of the rover |
+| E | Get in or out of the rover, open the airlock doors, take a lift |
+| Q | Take a lift down |
 | L | Rover headlights |
 | V | See from inside or outside |
 | N (hold) | Make time run fast. This is for testing. |
@@ -54,7 +62,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Mac
 
-**Version 0.1.0 worked on a Mac. Version 1.1.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
+**Version 0.1.0 worked on a Mac. Version 2.0.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
@@ -87,6 +95,11 @@ Reconnaissance Orbiter) and the Kaguya (SELENE) team (JAXA).
 Barker, M. K., and others (2016), Icarus 273, 346-355.  
 https://imbrium.mit.edu/DATA/SLDEM2015/  
 Changed: cut out, softened, enlarged and given small craters.
+
+**Letters on the signs of the base**  
+Inter, by The Inter Project Authors. https://rsms.me/inter/  
+Licence: SIL Open Font License 1.1. https://openfontlicense.org  
+Changed: turned into shapes.
 
 **How the astronaut walks**  
 Helwig, N. and Hsiao-Wecksler, E. (2016). Multivariate Gait Data.  
