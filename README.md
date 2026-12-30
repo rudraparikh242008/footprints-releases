@@ -4,7 +4,7 @@ Explore the Moon alone, on foot and by rover.
 
 ![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 2.2.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
+**This is version 2.3.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. Your suit now has limited oxygen. The story and the rest of the survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -22,7 +22,14 @@ Explore the Moon alone, on foot and by rover.
 
 ![The Moon base by day](base.png)
 
-## What is new in 2.2.0
+## What is new in 2.3.0
+
+- Your suit holds oxygen for 30 minutes of walking. Running uses it twice as fast.
+- You are warned in time: a beep at 25 %, then an alarm, a red light and heavy breathing at 10 %. If you run out, you wake up inside the base.
+- The airlock fills your suit while the air comes in. The rover can fill it about 3 times, once its door is shut. Park the rover in the garage to fill its own tanks.
+- These are the first sounds in the game. You can change how loud they are in the settings.
+
+## What was new in 2.2.0
 
 - You open and close the airlock's heavy doors by hand. Hold **E** to turn the wheel and push the door. Shut it behind you, wait a moment for the air, then open the next one.
 - The doors stay solid while they move, no longer swing through their frames, and wait when you are in the way
@@ -53,7 +60,7 @@ Explore the Moon alone, on foot and by rover.
 
 ## What is not in it yet
 
-- Oxygen, food and water, the map, the story and sound
+- Food and water, the rover's battery, the cold, the map, the story, music and most sounds
 - Working things in the base: the computers, beds, kitchen and other equipment are only there to look at for now.
 - Saving. Every start is a new start. Only your settings are kept.
 
@@ -84,7 +91,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Mac
 
-**Version 0.1.0 worked on a Mac. Version 2.2.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
+**Version 0.1.0 worked on a Mac. Version 2.3.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
@@ -92,7 +99,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Credits
 
-Made with [Godot Engine](https://godotengine.org/license). Code, 3D models, the home and loading screens, and writing were made with AI (Claude, by Anthropic).
+Made with [Godot Engine](https://godotengine.org/license). Code, 3D models, sounds, the home and loading screens, and writing were made with AI (Claude, by Anthropic).
 
 **Earth**  
 NASA Earth Observatory, Blue Marble Next Generation (April 2004).  
