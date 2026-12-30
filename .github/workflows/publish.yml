@@ -1,0 +1,19 @@
+name: Publish
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join the parts and check them
+        run: |
+          for f in $(cut -c67- SHA256SUMS); do cat parts/$f.* > $f; done
+          sha256sum -c SHA256SUMS
+      - name: Publish the version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create v2.4.0 $(cut -c67- SHA256SUMS) --repo "$GITHUB_REPOSITORY" --target main --latest --title "Footprints 2.4.0" --notes-file notes.md
