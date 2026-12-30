@@ -4,7 +4,7 @@ Explore the Moon alone, on foot and by rover.
 
 ![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 2.1.1.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
+**This is version 2.1.2.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -22,7 +22,11 @@ Explore the Moon alone, on foot and by rover.
 
 ![The Moon base by day](base.png)
 
-## What is new in 2.1.1
+## What is new in 2.1.2
+
+- Two strange thin walls of soil behind the base are gone
+
+## What was new in 2.1.1
 
 - Walking and running look natural. The feet slow down before they land, touch the ground heel first and roll off the toes, and the knees bend and stretch smoothly.
 - The boots bend at the toes
@@ -70,7 +74,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Mac
 
-**Version 0.1.0 worked on a Mac. Version 2.1.1 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
+**Version 0.1.0 worked on a Mac. Version 2.1.2 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
