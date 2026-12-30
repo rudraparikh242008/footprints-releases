@@ -4,7 +4,7 @@ Explore the Moon alone, on foot and by rover.
 
 ![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 2.1.3.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
+**This is version 2.2.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. The story and survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -22,7 +22,12 @@ Explore the Moon alone, on foot and by rover.
 
 ![The Moon base by day](base.png)
 
-## What is new in 2.1.3
+## What is new in 2.2.0
+
+- You open and close the airlock's heavy doors by hand. Hold **E** to turn the wheel and push the door. Shut it behind you, wait a moment for the air, then open the next one.
+- The doors stay solid while they move, no longer swing through their frames, and wait when you are in the way
+
+## What was new in 2.1.3
 
 - The long curved desks, benches and cupboards in the base are smooth. Before, dark patches flickered along their curves.
 
@@ -61,7 +66,8 @@ Explore the Moon alone, on foot and by rover.
 | W A S D | Walk, or drive |
 | Shift | Run |
 | Space | Jump, or brake |
-| E | Get in or out of the rover, open the airlock doors, take a lift, put your suit on |
+| E | Get in or out of the rover, take a lift, put your suit on |
+| E (hold) | Open or close an airlock door |
 | Q | Take a lift down |
 | L | Rover headlights |
 | V | See from inside or outside |
@@ -78,7 +84,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Mac
 
-**Version 0.1.0 worked on a Mac. Version 2.1.3 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
+**Version 0.1.0 worked on a Mac. Version 2.2.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
