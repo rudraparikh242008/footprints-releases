@@ -4,7 +4,7 @@ Explore the Moon alone, on foot and by rover.
 
 ![The home screen: an astronaut on the Moon at night, under the Earth](home.png)
 
-**This is version 2.3.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. Your suit now has limited oxygen. The story and the rest of the survival parts are still being made.
+**This is version 2.4.0.** You can explore the Moon freely, on foot and by rover, and walk through your own Moon base. Your suit has limited oxygen, the rover has a battery, and the nights are cold. The story and the rest of the survival parts are still being made.
 
 **[Download it here](https://github.com/rudraparikh242008/footprints-releases/releases)**
 
@@ -22,7 +22,14 @@ Explore the Moon alone, on foot and by rover.
 
 ![The Moon base by day](base.png)
 
-## What is new in 2.3.0
+## What is new in 2.4.0
+
+- The rover has a battery, good for about 60 minutes of driving. At night it empties faster, because the cabin must stay warm.
+- A beep at 25 % and an alarm at 10 % warn you. When it is empty, the rover rolls to a stop, and its lamps and heating go off.
+- The garage charges it in less than a minute. Sunlight charges it slowly while it stands.
+- In the dark, frost grows in from the edges of your visor. Heavy frost makes you use more oxygen. The rover, the base and sunlight melt it.
+
+## What was new in 2.3.0
 
 - Your suit holds oxygen for 30 minutes of walking. Running uses it twice as fast.
 - You are warned in time: a beep at 25 %, then an alarm, a red light and heavy breathing at 10 %. If you run out, you wake up inside the base.
@@ -60,7 +67,7 @@ Explore the Moon alone, on foot and by rover.
 
 ## What is not in it yet
 
-- Food and water, the rover's battery, the cold, the map, the story, music and most sounds
+- Food and water, the map, the story, music and most sounds
 - Working things in the base: the computers, beds, kitchen and other equipment are only there to look at for now.
 - Saving. Every start is a new start. Only your settings are kept.
 
@@ -91,7 +98,7 @@ The game needs a graphics card or chip that supports Vulkan. If it runs slowly, 
 
 ## Mac
 
-**Version 0.1.0 worked on a Mac. Version 2.3.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
+**Version 0.1.0 worked on a Mac. Version 2.4.0 has not been tried on one yet.** If it does not work, the older versions are still on the download page.
 
 1. Download the `.zip` file and open it, then drag Footprints into Applications.
 2. Open Footprints. Your Mac says that it cannot check the app, because it has no paid Apple signature. Close that message.
